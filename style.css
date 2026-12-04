@@ -101,3 +101,83 @@ footer{padding:28px 5.2%;display:flex;justify-content:space-between;gap:20px;bor
  .contact-form{grid-template-columns:1fr;padding:17px;gap:16px}.contact-form .details,.submit-button,.form-note{grid-column:1}
  footer{gap:13px}
 }
+.intro-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #050607;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  transition: opacity .7s ease, visibility .7s ease;
+}
+
+.intro-screen.exit {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.intro-content {
+  padding: 25px;
+}
+
+.intro-logo {
+  width: 65px;
+  height: 65px;
+  border: 1px solid #ddd;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 15px;
+  font-size: 38px;
+}
+
+.intro-brand {
+  font-weight: 800;
+  letter-spacing: 7px;
+  font-size: 19px;
+}
+
+.intro-brand span,
+.intro-content h1 span {
+  color: #ed1022;
+}
+
+.intro-code {
+  color: #ed1022;
+  font: 10px "DM Mono", monospace;
+  letter-spacing: 2px;
+  margin: 45px 0 25px;
+}
+
+.intro-content h1 {
+  font-size: clamp(38px, 8vw, 75px);
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.intro-tagline {
+  color: #aeb4b8;
+  font: 12px "DM Mono", monospace;
+}
+
+#enter-site {
+  background: transparent;
+  border: 1px solid #ed1022;
+  color: white;
+  padding: 17px 30px;
+  margin: 35px 0;
+  font: 11px "DM Mono", monospace;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+#enter-site:hover {
+  background: #ed1022;
+}
+
+.intro-content small {
+  display: block;
+  color: #777f83;
+  font: 9px "DM Mono", monospace;
+  letter-spacing: 2px;
+}
