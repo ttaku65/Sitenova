@@ -1,12 +1,3 @@
-# SITENOVA — One-page website
+SITENOVA one-page refresh
 
-The website is now a single scrolling page. Navigation links jump to sections: Home, Projects, Services, About and Contact.
-
-Upload/replace `index.html`, `style.css`, `script.js`, and the complete `assets/` folder in the repository root. The old separate HTML pages can remain in GitHub; the new homepage no longer links to them.
-
-Assets required:
-- `assets/chrome-hero.webp`
-- `assets/tyche-live-screenshot.webp`
-- `assets/el-tiempo-live-screenshot.webp`
-- `assets/mojo-live-screenshot.webp`
-- `assets/founder-portrait.jpeg`
+Replace index.html, style.css and script.js in the repository root. Upload the assets folder contents into the existing assets/ folder, keeping the exact filenames. The page is responsive and includes a mobile menu and enquiry mailto form.
